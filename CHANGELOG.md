@@ -7,6 +7,14 @@ videotutorial de seguridad-graneros donde apareció el defecto. Las versiones an
 
 ## [Sin publicar]
 
+### Cambia
+
+- **El job de pruebas pide el runner propio del Xeon en vez de uno hospedado por GitHub.** La
+  expresión de `runs-on` es la misma que ya usan el resto de repos del ecosistema: pide
+  `self-hosted, xeon-ci` cuando la variable `RUNNER_CI` del repo vale `xeon`, salvo en las PRs que
+  vienen de un fork (ahí el código es ajeno y cae a `ubuntu-latest`). Motivo: la CI de este repo
+  estaba desactivada a mano porque sus jobs corrían en los runners hospedados de GitHub.
+
 ## 1.18.2 — 2026-10-17
 
 El bloque «Cambia (ya publicado en la 1.18.0)» de más abajo se conserva como referencia: salió en la 1.18.0.
