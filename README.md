@@ -245,7 +245,6 @@ Detalle completo en [docs/PRIVACIDAD.md](docs/PRIVACIDAD.md) y
 | [docs/GUIONES.md](docs/GUIONES.md) | Estructura de un guion y del guion maestro, uso programático desde Node y la API completa |
 | [docs/PRIVACIDAD.md](docs/PRIVACIDAD.md) | El portero: entorno, chequeo en vivo, `abrirFiltrado`/`abrirVerificado`, `cubrir`/`descubrir` |
 | [docs/AUDITORIA.md](docs/AUDITORIA.md) | `demo auditar`: cómo muestrea, el patrón anclado, `auditoria.validar` y sus límites honestos |
-| [docs/LICENCIA-PENDIENTE.md](docs/LICENCIA-PENDIENTE.md) | Titularidad y licencia: decisión pendiente, con sus opciones y la GPL de `ffmpeg-static` |
 
 ## Cómo se prueba
 
@@ -268,10 +267,4 @@ Compatible con Node 20 y Node 22+. El script `pruebas/correr.mjs` descubre y eje
 
 ## Licencia
 
-**Sin definir todavía.** El repo no declara licencia y `package.json` no trae el campo
-`license`: por omisión, todos los derechos reservados. Como lo consumen tres frentes que por
-regla no se mezclan (Municipalidad de Graneros, muni-kit y KraftDo), conviene resolverlo por
-escrito. La pregunta, las opciones y la restricción independiente que impone la GPL de
-`ffmpeg-static` están planteadas en
-[docs/LICENCIA-PENDIENTE.md](docs/LICENCIA-PENDIENTE.md). **No la decida quien mantenga este
-archivo.**
+Software propietario de la Ilustre Municipalidad de Graneros. Ver [LICENSE](LICENSE). Los modelos de voz y las dependencias de terceros conservan su licencia de origen.

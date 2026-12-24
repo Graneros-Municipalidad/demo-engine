@@ -1,6 +1,8 @@
 {
   "name": "demo-engine",
-  "version": "1.18.2",
+  "version": "1.19.0",
+  "license": "UNLICENSED",
+  "private": true,
   "type": "module",
   "description": "Motor genérico de videos-tutorial para sistemas web.",
   "bin": {
@@ -11,6 +13,7 @@
   },
   "files": [
     "cli.mjs",
+    "LICENSE",
     "src",
     "plantillas",
     "skill",

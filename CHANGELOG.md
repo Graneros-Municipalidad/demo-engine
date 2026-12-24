@@ -7,6 +7,13 @@ videotutorial de seguridad-graneros donde apareció el defecto. Las versiones an
 
 ## [Sin publicar]
 
+## 1.19.0 — 2026-12-24
+
+### Cambia
+
+- **Licencia propietaria.** El paquete declara UNLICENSED e incluye LICENSE, con titular Ilustre Municipalidad de Graneros.
+- **Paquete privado para npm.** "private": true impide publicarlo en el registro; la instalación desde GitHub no cambia.
+
 ## 1.18.2 — 2026-10-17
 
 El bloque «Cambia (ya publicado en la 1.18.0)» de más abajo se conserva como referencia: salió en la 1.18.0.
